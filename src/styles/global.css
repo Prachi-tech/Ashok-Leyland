@@ -1,0 +1,411 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+@import "tailwindcss";
+
+/* ==========================================================
+   GLOBAL RESET
+========================================================== */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==========================================================
+   ROOT VARIABLES
+========================================================== */
+
+:root {
+  /* Brand Colors */
+  --primary: #003b73;
+  --primary-light: #0056a6;
+  --secondary: #2563eb;
+
+  /* Backgrounds */
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --surface-light: #f1f5f9;
+
+  /* Text */
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+
+  /* Borders */
+  --border: #e2e8f0;
+
+  /* Status */
+  --success: #16a34a;
+  --warning: #f59e0b;
+  --danger: #dc2626;
+
+  /* Effects */
+  --shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 18px 40px rgba(0, 59, 115, 0.15);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  --transition: all 0.3s ease;
+}
+
+/* ==========================================================
+   HTML
+========================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==========================================================
+   BODY
+========================================================== */
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--background);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* ==========================================================
+   TYPOGRAPHY
+========================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ==========================================================
+   MEDIA
+========================================================== */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ==========================================================
+   FORM ELEMENTS
+========================================================== */
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+}
+
+input,
+textarea,
+select {
+  outline: none;
+  font-family: inherit;
+}
+
+/* ==========================================================
+   SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #edf2f7;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-light);
+}
+
+/* ==========================================================
+   CONTAINER
+========================================================== */
+
+.container-custom {
+  width: min(1200px, 92%);
+  margin-inline: auto;
+}
+
+/* ==========================================================
+   SECTION
+========================================================== */
+
+.page-section {
+  padding: 5rem 0;
+}
+
+/* ==========================================================
+   TITLES
+========================================================== */
+
+.page-title {
+  font-size: clamp(2.2rem, 4vw, 3.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--primary);
+}
+
+.page-subtitle {
+  margin-top: 1rem;
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* ==========================================================
+   CARDS
+========================================================== */
+
+.enterprise-card {
+  background: rgba(255, 255, 255, 0.82);
+
+  backdrop-filter: blur(16px);
+
+  -webkit-backdrop-filter: blur(16px);
+
+  border-radius: var(--radius-lg);
+
+  border: 1px solid rgba(255, 255, 255, 0.5);
+
+  box-shadow: var(--shadow);
+
+  transition: var(--transition);
+}
+
+.enterprise-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card-shadow {
+  box-shadow: var(--shadow);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+.primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 14px 30px;
+
+  border-radius: 14px;
+
+  background: var(--primary);
+
+  color: white;
+
+  font-weight: 600;
+
+  transition: var(--transition);
+}
+
+.primary-btn:hover {
+  background: var(--primary-light);
+  transform: translateY(-2px);
+}
+
+.outline-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 14px 30px;
+
+  border: 2px solid var(--primary);
+
+  border-radius: 14px;
+
+  color: var(--primary);
+
+  background: white;
+
+  transition: var(--transition);
+}
+
+.outline-btn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+/* ==========================================================
+   BACKGROUNDS
+========================================================== */
+
+.primary-gradient {
+  background: linear-gradient(
+    135deg,
+    var(--primary),
+    var(--primary-light)
+  );
+}
+
+.hero-gradient {
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #edf6ff,
+    #dbeafe
+  );
+}
+
+.text-gradient {
+  background: linear-gradient(
+    90deg,
+    var(--primary),
+    var(--secondary)
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* ==========================================================
+   UTILITIES
+========================================================== */
+
+.text-center {
+  text-align: center;
+}
+
+.rounded-xl {
+  border-radius: 24px;
+}
+
+.hover-scale {
+  transition: var(--transition);
+}
+
+.hover-scale:hover {
+  transform: scale(1.03);
+}
+
+.transition-default {
+  transition: var(--transition);
+}
+
+/* ==========================================================
+   ANIMATIONS
+========================================================== */
+
+.fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.float {
+  animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floating {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width: 992px) {
+  .page-section {
+    padding: 4rem 0;
+  }
+
+  .page-title {
+    font-size: 2.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .container-custom {
+    width: 94%;
+  }
+
+  .page-title {
+    font-size: 2.2rem;
+  }
+
+  .page-subtitle {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .page-section {
+    padding: 3rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 1.9rem;
+  }
+
+  .primary-btn,
+  .outline-btn {
+    width: 100%;
+  }
+}
